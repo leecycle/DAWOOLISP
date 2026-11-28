@@ -8,10 +8,9 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 ## 확인 환경
 
-| 운영체제 | 사용자 확인 CAD |
-|---|---|
-| Windows | AutoCAD 2021 |
-| Windows | ZWCAD 2024 |
+- AutoCAD 2021~2027 (Windows x64, 정규 AutoCAD; CAD 실기 검증 별도)
+- ZWCAD 2024 (Windows)
+- DLL 빌드 기준: AutoCAD 2021~2024 Framework / 2025~2026 .NET 8 / 2027 .NET 10 / ZWCAD 2024 Professional
 
 다른 CAD 버전은 해당 환경에서 실행 확인이 필요합니다.
 
