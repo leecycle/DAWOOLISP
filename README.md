@@ -10,6 +10,12 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 1.0.1 공개베타
+
+[**DawooLISP 1.0.1 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.1/DawooLISP.1.0.1.zip) · [공개베타 변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.1)
+
+`DWJJJ`에서 경사진 일반선을 3D 폴리선과 연결할 때 원래 XYZ 좌표를 유지합니다. 같은 높이의 수평선은 기존 2D 방식으로 연결됩니다. 두 동작을 AutoCAD와 ZWCAD에서 확인했습니다.
+
 ## 확인 환경
 
 - AutoCAD 2021~2027 (Windows x64, 정규 AutoCAD; CAD 실기 검증 별도)
