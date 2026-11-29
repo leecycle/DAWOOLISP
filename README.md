@@ -2,15 +2,13 @@
 
 AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로그램**입니다.
 
-**현재 정식 버전: 1.0.0 · 배포일: 2026-11-28**
+**현재 테스트 버전 1.0.0**
 
-[기존 1.0.0 설치기](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0_Setup.exe) · [도로 선형·S3P 수정 설치기](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0_Road_S3P_Setup.exe) · [1.0.0 릴리스](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
+[**DawooLISP 1.0.0.zip 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0.zip) · [테스트 변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
-## 도로 선형·S3P 수정판
+## 도로 선형·S3P 수정
 
-AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용한 수정판입니다. 설치 버전과 경로는 1.0.0·`C:\DAWOO\DawooLISP`입니다. 수정판은 수동 설치로 적용되며, `DW_OP` 자동 업데이트는 정식 ZIP을 사용합니다. [수정판 변경 사항](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
-
-이전 시험판 기록은 [도로 선형 표준레이어 시험판 1](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0-road-layer-test.1)에서 볼 수 있습니다.
+AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
 ## 확인 환경
 
@@ -23,7 +21,7 @@ AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 �
 ## 설치
 
 1. AutoCAD와 ZWCAD를 모두 종료합니다.
-2. 아래 배포 파일에서 기존 정식 설치기 또는 도로 선형·S3P 수정 설치기를 내려받아 실행합니다.
+2. [DawooLISP 1.0.0.zip](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0.zip)을 내려받아 압축을 풀고 `Install.exe`를 실행합니다.
 3. 설치가 끝나면 CAD를 다시 엽니다.
 
 설치 경로는 **`C:\DAWOO\DawooLISP`**입니다.
@@ -80,7 +78,7 @@ AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 �
 
 ## 업데이트·백업·제거
 
-`DW_OP`의 최신 버전 확인·업데이트 기능을 사용하거나, [최신 릴리스](https://github.com/leecycle/DAWOOLISP/releases/latest)의 설치기를 실행합니다.
+현재 테스트판은 상단의 ZIP을 내려받아 수동으로 설치합니다.
 
 통합판 백업은 다음 폴더 바로 아래의 **`Previous-날짜`** 폴더에 저장합니다.
 
@@ -90,15 +88,9 @@ AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 �
 
 제거는 설치 폴더의 `Uninstall.exe` 또는 Windows의 설치된 앱에서 진행합니다.
 
-## 배포 파일
+## 테스트 파일
 
-| 파일 | 용도 |
-|---|---|
-| [`DawooLISP_1.0.0_Setup.exe`](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0_Setup.exe) | 기존 정식판 수동 설치 |
-| [`DawooLISP_1.0.0_Road_S3P_Setup.exe`](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0_Road_S3P_Setup.exe) | 도로 선형·S3P 수정판 수동 설치 |
-| [`DawooLISP.1.0.0.zip`](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP.1.0.0.zip) | 자동 업데이트용 ZIP, 내부에 `Install.exe` 포함 |
-
-세 파일의 해시는 [1.0.0 릴리스의 SHA256 표](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0#sha256)에서 확인할 수 있습니다.
+[DawooLISP 1.0.0.zip](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0.zip)에는 두 CAD에서 사용하는 통합 설치기 `Install.exe`가 들어 있습니다. [ZIP의 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0#sha256)
 
 ## 1.0.0 확인 사항
 
