@@ -6,6 +6,12 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 [**1.0.0 설치기 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0_Setup.exe) · [최신 릴리스](https://github.com/leecycle/DAWOOLISP/releases/latest) · [1.0.0 변경 사항](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 도로 선형 표준레이어 시험판
+
+[시험판 1 다운로드·변경 사항](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0-road-layer-test.1) · 2026-11-29
+
+AutoCAD·ZWCAD의 `DW_DPL` 출력 레이어를 표준화한 별도 시험판입니다. 설치 버전과 경로는 1.0.0·`C:\DAWOO\DawooLISP`를 유지하므로, 시험 설치기를 직접 실행하면 현재 설치본이 바뀝니다. 실제 CAD 작성 결과는 사용자 확인 대기입니다. 위의 정식 다운로드와 최신 정식 업데이트 대상은 계속 `v1.0.0`입니다.
+
 ## 확인 환경
 
 - AutoCAD 2021~2027 (Windows x64, 정규 AutoCAD; CAD 실기 검증 별도)
