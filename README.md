@@ -10,6 +10,16 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 1.0.8 공개베타
+
+[**DawooLISP 1.0.8 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.8/DawooLISP.1.0.8.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.8)
+
+새 설치·업데이트의 리본 패널 생성과 누락·중복 참조 복구, 실제 CUIX 경로와 등록 실패 처리를 보완했습니다. 등록 실패 시 이전 제품 파일·제거 프로그램·소유 등록 정보를 복원합니다. 도구막대 위치·숨김 상태와 개인 패널은 유지합니다.
+
+`DW_OP`에서 DawooLISP·DawooCivilLISP 설정을 선택해 기존 `.dwsettings`·`.dwcsettings` 형식으로 저장·복원합니다. `DW_PP` 종료 판정, `DW_CALS` 가져오기 완료·취소 시 Excel 참조 정리, `DWJJJ` 끝점 캐시와 설정·INI 읽기 및 메뉴 캐시 처리를 보완했습니다. Excel 닫기 이벤트와 다른 Excel 작업의 강제 종료는 추가하지 않았습니다.
+
+두 CAD용 새 컴파일 결과와 로더·명령 등록, 설정·연결 모의 검사 및 격리 Inno 복구 검증을 통과했습니다. 실제 CAD의 메뉴·도면 결과와 소요 시간은 사용자 시험 대기입니다. 공개베타 업데이트는 `DW_OP`의 업데이트 채널이 **공개베타**일 때 제공됩니다. CAD 사용자 프로필이 없는 PC는 CAD를 한 번 실행해 프로필을 만든 뒤 설치 등록을 적용하세요.
+
 ## 1.0.7 공개베타
 
 [**DawooLISP 1.0.7 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.7/DawooLISP.1.0.7.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.7)
