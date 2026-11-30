@@ -10,6 +10,14 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 1.0.7 공개베타
+
+[**DawooLISP 1.0.7 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.7/DawooLISP.1.0.7.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.7)
+
+`DW_PEL`에서 이동거리 **0**을 입력해도 기준 위치에 작성합니다. `DW_CL`은 설정창 처리가 끝난 뒤 CAD 명령으로 저장과 정리를 실행하도록 수정해 AUDIT 호출 경로를 보완했습니다. 정리 전 저장을 선택하면 저장 완료를 확인하며, 실패·취소 시 정리를 중단합니다.
+
+두 CAD의 새 컴파일 결과와 관련 DLL, 로더 경로·명령 등록 및 모의 검증을 확인했습니다. 실제 CAD 동작은 사용자 시험 대기입니다. 공개베타 업데이트는 `DW_OP`의 업데이트 채널이 **공개베타**일 때 제공됩니다.
+
 ## 1.0.6 공개베타
 
 [**DawooLISP 1.0.6 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.6/DawooLISP.1.0.6.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.6)
