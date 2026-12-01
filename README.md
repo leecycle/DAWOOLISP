@@ -10,6 +10,14 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 1.0.10 공개베타 · AutoCAD DW_JI
+
+[**DawooLISP 1.0.10 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.10/DawooLISP.1.0.10.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.10)
+
+AutoCAD의 `DW_JI`가 설정창 처리를 마친 뒤 지적도를 작성하도록 실행 순서를 보완했습니다. 주소·사각영역의 현재 도면/새 도면 출력에 적용하며, 지적선·지번 배치·좌표계·속성 계산은 유지합니다. ZWCAD는 확인된 기존 출력 방식과 네이티브 런타임을 유지했습니다.
+
+새 VLX·ZELX, AutoCAD 대응 DLL 3개, 두 CAD의 로더 경로·명령 102개씩과 격리 설치·복구 검사를 확인했습니다. AutoCAD 2021에서 북리 4,610필지를 가져올 때 발생한 액세스 위반의 실제 해소 여부는 사용자 CAD 시험 대기입니다. 공개베타 자동 업데이트는 `DW_OP`의 채널이 **공개베타**일 때만 제공됩니다.
+
 ## 1.0.9 공개베타 · 설치기 수정
 
 [**DawooLISP 1.0.9 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.9/DawooLISP.1.0.9.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.9)
