@@ -10,6 +10,14 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 1.0.11 공개베타 · DW_JI 계산 선행
+
+[**DawooLISP 1.0.11 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.11/DawooLISP.1.0.11.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.11)
+
+AutoCAD·ZWCAD의 `DW_JI`는 지번 위치 계산을 먼저 모두 마친 뒤 경계선과 지번을 작성합니다. 원래 좌표 변환·위치 계산식, 링 순서와 지번·PNU·주소, 필지 속성 저장 및 현재/새 도면 출력 흐름을 유지합니다. 지번을 만들지 못한 필지의 번호·지번·PNU와 사유를 명령창에 최대 20건 표시하며, 위치를 임의 좌표로 대체하지 않습니다.
+
+새 VLX·ZELX와 두 CAD의 로더·명령 102개 등록을 검증했습니다. 앞선 AutoCAD 2021 독립 시험은 속성 저장을 제외한 계산 선행 방식으로 경계 4,643개·지번 4,641개·지번 미작성 2건을 정상 반환했습니다. 이번 제품의 속성 저장 포함 동작과 두 CAD의 실제 결과는 사용자 시험 대기입니다. 공개베타 자동 업데이트는 `DW_OP`의 채널이 **공개베타**일 때만 제공됩니다.
+
 ## 1.0.10 공개베타 · AutoCAD DW_JI
 
 [**DawooLISP 1.0.10 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.10/DawooLISP.1.0.10.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.10)
