@@ -20,6 +20,8 @@ AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 �
 
 **수치지형도 최종** · AutoCAD와 ZWCAD에서 `DW_NUM` 가져오기 정상 동작을 확인했습니다.
 
+두 CAD의 메뉴막대·리본·도구막대 이름은 **수치지형도**이며, 원본 좌표계는 도엽번호 자동판정으로 시작합니다. 이미 1.0.18을 사용 중이면 위 ZIP을 새로 내려받아 설치하세요.
+
 ## 1.0.17 공개베타 · DW_NUM 원본 자동판정과 새 도면 표기
 
 [**DawooLISP 1.0.17 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.17/DawooLISP.1.0.17.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.17)
