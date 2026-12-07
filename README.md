@@ -10,6 +10,14 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 1.1.1 공개베타 · DW_SLL 설정창과 사각 입력
+
+[**DawooLISP 1.1.1 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.1.1/DawooLISP.1.1.1.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.1.1)
+
+AutoCAD와 ZWCAD에서 `DW_SLL` 실행 중 `S`를 입력하면 경사선 설정창을 열 수 있습니다. 축척, 경사 입력 방식, 사각 적용, 수평 방향, 끝점 기준을 선택할 수 있습니다.
+
+사각을 켜면 비율 경사에만 각도를 묻습니다. Enter를 누르면 0°가 적용됩니다. 자동 업데이트는 `DW_OP`의 공개베타 채널에서 제공됩니다.
+
 ## 1.1.0 공개베타 · 경사선 그리기
 
 [**DawooLISP 1.1.0 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.1.0/DawooLISP.1.1.0.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.1.0)
