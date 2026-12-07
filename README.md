@@ -18,6 +18,8 @@ AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 �
 
 공개베타 자동 업데이트는 `DW_OP`의 공개베타 채널에서 제공됩니다.
 
+**수치지형도 최종** · AutoCAD와 ZWCAD에서 `DW_NUM` 가져오기 정상 동작을 확인했습니다.
+
 ## 1.0.17 공개베타 · DW_NUM 원본 자동판정과 새 도면 표기
 
 [**DawooLISP 1.0.17 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.17/DawooLISP.1.0.17.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.17)
