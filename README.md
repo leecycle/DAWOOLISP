@@ -2,7 +2,15 @@
 
 AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로그램**입니다.
 
-**현재 테스트 버전 1.0.0**
+## 2.0.0 정식버전 · 통합 도움말
+
+[**DawooLISP 2.0.0 정식버전 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v2.0.0/DawooLISP.2.0.0.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v2.0.0)
+
+`DW_HELP`에서 DawooLISP와 DawooCivilLISP의 통합 도움말을 엽니다. 명령 안내 110개와 설치·지도 자료·브이월드·기타 설정 안내를 수록했습니다.
+
+설정창과 보조 창에서도 **도움말** 버튼으로 해당 페이지를 열 수 있습니다. `DW_SLL`과 `DW_SLT`는 작은 화면에서 설정을 스크롤하고 하단 버튼을 계속 사용할 수 있습니다.
+
+**이전 테스트 버전 1.0.0**
 
 [**DawooLISP 1.0.0.zip 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0.zip) · [테스트 변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
@@ -186,7 +194,7 @@ AutoCAD의 `DW_JI`가 설정창 처리를 마친 뒤 지적도를 작성하도�
 ## 설치
 
 1. AutoCAD와 ZWCAD를 모두 종료합니다.
-2. [DawooLISP 1.0.0.zip](https://github.com/leecycle/DAWOOLISP/releases/download/v1.0.0/DawooLISP_1.0.0.zip)을 내려받아 압축을 풀고 `Install.exe`를 실행합니다.
+2. [DawooLISP 2.0.0 정식버전 ZIP](https://github.com/leecycle/DAWOOLISP/releases/download/v2.0.0/DawooLISP.2.0.0.zip)을 내려받아 압축을 풀고 `Install.exe`를 실행합니다.
 3. 설치가 끝나면 CAD를 다시 엽니다.
 
 설치 경로는 **`C:\DAWOO\DawooLISP`**입니다.
@@ -243,7 +251,7 @@ AutoCAD의 `DW_JI`가 설정창 처리를 마친 뒤 지적도를 작성하도�
 
 ## 업데이트·백업·제거
 
-현재 테스트판은 상단의 ZIP을 내려받아 수동으로 설치합니다.
+기존 통합판은 `DW_OP`에서 새 버전을 확인할 수 있습니다. 수동 설치에는 상단의 정식버전 ZIP을 사용합니다.
 
 통합판 백업은 다음 폴더 바로 아래의 **`Previous-날짜`** 폴더에 저장합니다.
 
