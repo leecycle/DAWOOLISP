@@ -2,6 +2,14 @@
 
 AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로그램**입니다.
 
+## 3.0.0 정식버전 · DW_CALC 객체 길이·면적 연산
+
+[**DawooLISP 3.0.0 정식버전 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.0/DawooLISP.3.0.0.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.0)
+
+AutoCAD와 ZWCAD에서 확인한 2.1.3 공개베타를 정식 배포합니다. `DW_CALC`에서 여러 객체의 길이와 면적을 계산하고, 면적(점)에서는 여러 닫힌 영역의 안쪽을 차례로 지정할 수 있습니다. 더하기·빼기·곱하기·나누기·평균을 지원하며, 계산 기록에 연산과 반영 개수가 표시됩니다.
+
+압축을 풀고 `Install.exe`를 실행합니다. 기존 통합판에서는 `DW_OP`에서 정식 업데이트를 확인할 수 있습니다.
+
 ## 2.0.0 정식버전 · 통합 도움말
 
 [**DawooLISP 2.0.0 정식버전 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v2.0.0/DawooLISP.2.0.0.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v2.0.0)
@@ -202,7 +210,7 @@ AutoCAD의 `DW_JI`가 설정창 처리를 마친 뒤 지적도를 작성하도�
 ## 설치
 
 1. AutoCAD와 ZWCAD를 모두 종료합니다.
-2. [DawooLISP 2.0.0 정식버전 ZIP](https://github.com/leecycle/DAWOOLISP/releases/download/v2.0.0/DawooLISP.2.0.0.zip)을 내려받아 압축을 풀고 `Install.exe`를 실행합니다.
+2. [DawooLISP 3.0.0 정식버전 ZIP](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.0/DawooLISP.3.0.0.zip)을 내려받아 압축을 풀고 `Install.exe`를 실행합니다.
 3. 설치가 끝나면 CAD를 다시 엽니다.
 
 설치 경로는 **`C:\DAWOO\DawooLISP`**입니다.
