@@ -18,6 +18,14 @@ AutoCAD와 ZWCAD에서 사용하는 **DawooLISP · DawooCivilLISP 통합 프로�
 
 AutoCAD·ZWCAD의 도로 선형 작성(`DW_DPL`)과 선형 표기(`DW_S3P`)에 표준 레이어를 적용했습니다. 이번 ZIP은 정식 배포 전 수동 설치용입니다. [수정 내역](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.0.0)
 
+## 2.1.3 공개베타 · DW_CALC 객체 길이·면적 연산
+
+[**DawooLISP 2.1.3 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v2.1.3/DawooLISP.2.1.3.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v2.1.3)
+
+AutoCAD와 ZWCAD의 `DW_CALC`에서 여러 객체를 선택해 길이와 면적을 계산할 수 있습니다. 면적(점)은 닫힌 영역의 안쪽을 차례로 클릭한 뒤 Enter를 누르면 여러 영역의 면적을 계산합니다.
+
+더하기, 빼기, 곱하기, 나누기, 평균을 지원합니다. 빼기와 나누기는 지정 순서를 따르며, 계산 기록에 연산과 반영 개수가 표시됩니다. 자동 업데이트는 `DW_OP`의 공개베타 채널에서 제공됩니다.
+
 ## 1.2.1 공개베타 · 리본과 메뉴 순서
 
 [**DawooLISP 1.2.1 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v1.2.1/DawooLISP.1.2.1.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v1.2.1)
