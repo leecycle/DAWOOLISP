@@ -10,6 +10,17 @@ AutoCAD와 ZWCAD에서 확인한 2.1.3 공개베타를 정식 배포합니다. `
 
 압축을 풀고 `Install.exe`를 실행합니다. 기존 통합판에서는 `DW_OP`에서 정식 업데이트를 확인할 수 있습니다.
 
+## 3.0.2 공개베타 · DW_TIN 원지반 표면과 단축키
+
+[**DawooLISP 3.0.2 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.2/DawooLISP.3.0.2.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.2)
+
+- **DW_TIN 원지반 표면 만들기**. 저장 전에 도면 단위와 미터 환산값을 표시합니다. 선택한 면과 같은 레이어·도면 공간의 삼각면을 조회하며, 조회에 실패하면 저장을 중단합니다. XML 덮어쓰기에 실패하면 기존 파일을 복구하고, 복구할 수 없으면 `.bak` 파일에 보관합니다.
+- **기본 단축키**. AutoCAD와 ZWCAD에서 개인 단축키를 유지하고 PGP에 빠진 기본 단축키만 추가합니다.
+
+AutoCAD와 ZWCAD에서 단위 표시, XML 저장, 덮어쓰기 실패 시 기존 XML 보존, 단축키 등록을 확인했습니다. Civil 3D에서 LandXML 가져오기도 확인했습니다.
+
+압축을 풀고 `Install.exe`를 실행합니다. 자동 업데이트는 `DW_OP`의 업데이트 채널을 **공개베타**로 선택하면 제공됩니다.
+
 ## 2.0.0 정식버전 · 통합 도움말
 
 [**DawooLISP 2.0.0 정식버전 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v2.0.0/DawooLISP.2.0.0.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v2.0.0)
