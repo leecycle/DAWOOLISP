@@ -10,6 +10,16 @@ AutoCAD와 ZWCAD에서 확인한 2.1.3 공개베타를 정식 배포합니다. `
 
 압축을 풀고 `Install.exe`를 실행합니다. 기존 통합판에서는 `DW_OP`에서 정식 업데이트를 확인할 수 있습니다.
 
+## 3.0.5 공개베타 · DW_DEF 도면 환경설정
+
+[**DawooLISP 3.0.5 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.5/DawooLISP.3.0.5.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.5)
+
+`DW_DEF` 기본 환경에서 오른쪽 체크박스의 시작 위치를 맞추고, 단위 글자가 잘리지 않도록 도면 단위 선택 칸을 넓혔습니다.
+
+AutoCAD와 ZWCAD에서 화면 배율을 바꿔도 단위 글자가 온전히 표시되고, 밀리미터(`INSUNITS=4`)와 미터(`INSUNITS=6`)가 각각 적용되는 것을 확인했습니다.
+
+압축을 풀고 `Install.exe`를 실행합니다. 자동 업데이트는 `DW_OP`에서 **공개베타** 채널을 선택하면 제공됩니다.
+
 ## 3.0.2 공개베타 · DW_TIN 원지반 표면과 단축키
 
 [**DawooLISP 3.0.2 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.2/DawooLISP.3.0.2.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.2)
