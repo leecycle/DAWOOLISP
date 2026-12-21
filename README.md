@@ -10,6 +10,14 @@ AutoCAD와 ZWCAD에서 확인한 2.1.3 공개베타를 정식 배포합니다. `
 
 압축을 풀고 `Install.exe`를 실행합니다. 기존 통합판에서는 `DW_OP`에서 정식 업데이트를 확인할 수 있습니다.
 
+## 3.0.6 공개베타 · ZWCAD 2022 시작 등록
+
+[**DawooLISP 3.0.6 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.6/DawooLISP.3.0.6.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.6)
+
+ZWCAD 2022에서 사용자 메뉴 파일 `KTOOL.CUIX`를 보존하면서 해당 CAD 프로필에 Dawoo 시작 로더를 등록하도록 설치기를 수정했습니다. ZWCAD 2022에서 `DW_OP` 설정창이 열리고 기존 KTOOL 메뉴가 유지되는 것을 확인했습니다.
+
+압축을 풀고 `Install.exe`를 실행합니다. 자동 업데이트는 `DW_OP`에서 **공개베타** 채널을 선택하면 제공됩니다.
+
 ## 3.0.5 공개베타 · DW_DEF 도면 환경설정
 
 [**DawooLISP 3.0.5 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.5/DawooLISP.3.0.5.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.5)
