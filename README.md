@@ -10,6 +10,16 @@ AutoCAD와 ZWCAD에서 확인한 2.1.3 공개베타를 정식 배포합니다. `
 
 압축을 풀고 `Install.exe`를 실행합니다. 기존 통합판에서는 `DW_OP`에서 정식 업데이트를 확인할 수 있습니다.
 
+## 3.0.8 공개베타 · DW_GRP 종단 추출
+
+[**DawooLISP 3.0.8 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.8/DawooLISP.3.0.8.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.8)
+
+AutoCAD와 ZWCAD의 `DW_GRP`에서 중심선 표고 계산에 영향이 없는 바깥쪽 교점 충돌은 지나갑니다. 표고를 확정하기 어려운 측점은 거리와 사유를 표시하고 다음 측점의 계산을 계속합니다.
+
+중심선에서 단차의 진행 방향 앞뒤 표고가 확인되면 두 높이를 같은 측점에 기록해 종단 지반선을 수직으로 꺾어 그립니다.
+
+압축을 풀고 `Install.exe`를 실행합니다. 자동 업데이트는 `DW_OP`에서 **공개베타** 채널을 선택하면 제공됩니다.
+
 ## 3.0.6 공개베타 · ZWCAD 2022 시작 등록
 
 [**DawooLISP 3.0.6 공개베타 ZIP 다운로드**](https://github.com/leecycle/DAWOOLISP/releases/download/v3.0.6/DawooLISP.3.0.6.zip) · [변경 사항 및 SHA256](https://github.com/leecycle/DAWOOLISP/releases/tag/v3.0.6)
